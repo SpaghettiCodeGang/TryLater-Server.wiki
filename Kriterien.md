@@ -24,7 +24,7 @@
 - Der Benutzer muss Empfehlungen beim Erstellen kategorisieren.
 - Der Benutzer muss einen Titel für seine Empfehlung hinzufügen.
 - Der Benutzer kann eine Notiz für seine Empfehlung hinzufügen.
-- Der Benutzer muss ein Bild in seiner Empfehlung hinzufügen.
+- Der Benutzer kann ein Bild in seiner Empfehlung hinzufügen.
 - Der Benutzer kann eine URL für seine Empfehlung hinzufügen.
 - Der Benutzer muss eine Bewertung für seine Empfehlung hinzufügen.
 - Der Benutzer kann Empfehlungen an Freunde und Gruppen senden.
