@@ -33,7 +33,8 @@
 
 ### System
 - Das System gibt die verfügbaren Kategorien der Empfehlungen vor.
-- Den Empfehlungs-Kategorien sind feste Farbe zugelegt.
+- Das System gibt die verfügbaren Tags der Empfehlungen vor.
+- Das System legt Farben für die Kategorien fest.
 
 # Wunschkriterien
 - Der Benutzer kann seine erstellten Empfehlungen einsehen.
