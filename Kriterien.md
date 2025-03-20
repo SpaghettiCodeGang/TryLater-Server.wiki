@@ -24,7 +24,12 @@
 - Der Benutzer muss Empfehlungen beim Erstellen kategorisieren.
 - Der Benutzer muss einen Titel für seine Empfehlung hinzufügen.
 - Der Benutzer kann eine Notiz für seine Empfehlung hinzufügen.
-- Der Benutzer kann ein Bild in seiner Empfehlung hinterlegen.
+- Der Benutzer muss ein Bild in seiner Empfehlung hinzufügen.
+- Der Benutzer kann eine URL für seine Empfehlung hinzufügen.
+- Der Benutzer muss eine Bewertung für seine Empfehlung hinzufügen.
+- Der Benutzer kann Empfehlungen an Freunde und Gruppen senden.
+- Der Benutzer kann Empfehlungen an sich selbst senden.
+- Der Benutzer kann für seine Empfehlungen aus Kategoriespezifischen Tags auswählen.
 
 ### System
 - Das System gibt die verfügbaren Kategorien der Empfehlungen vor.
@@ -33,6 +38,8 @@
 # Wunschkriterien
 - Der Benutzer kann seine erstellten Empfehlungen einsehen.
 - Der Benutzer kann zwischen verschiedenen Farbthemen für seine Applikations-Ansicht wählen.
+- Der Benutzer kann eine Empfehlung der Kategorie "Location" über ein Kartenfenster präzise mit einem Ort verknüpfen.
+- Der Benutzer kann seine gespeicherten Empfehlungen mithilfe eines Filters explizit anhand ihrer optionalen Eigenschaften durchsuchen.
 
 # Abgrenzungskriterien
 
