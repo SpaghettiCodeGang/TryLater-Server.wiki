@@ -24,6 +24,8 @@
 - Der Benutzer muss Empfehlungen beim Erstellen kategorisieren.
 - Der Benutzer muss einen Titel für seine Empfehlung hinzufügen.
 - Der Benutzer kann eine Notiz für seine Empfehlung hinzufügen.
+- Der Benutzer kann ein Bild in seiner Empfehlung hinterlegen.
+- Der Benutzer muss durch Auswählen einer Kategorie eine Farbe für seine Empfehlung wählen.
 
 ### System
 - Das System gibt die verfügbaren Kategorien der Empfehlungen vor.
