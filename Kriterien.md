@@ -30,6 +30,9 @@
 - Das System gibt die verfügbaren Kategorien der Empfehlungen vor.
 - Den Empfehlungs-Kategorien sind feste Farbe zugelegt.
 
-## Wunschkriterien
+# Wunschkriterien
+- Der Benutzer kann seine erstellten Empfehlungen einsehen.
+- Der Benutzer kann zwischen verschiedenen Farbthemen für seine Applikations-Ansicht wählen.
 
-## Abgrenzungskriterien
+# Abgrenzungskriterien
+
