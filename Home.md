@@ -1,7 +1,7 @@
 ## Inhaltsverzeichnis
 
-### Analyse
+### 1. Analyse
 
 - [Kriterien](https://github.com/SpaghettiCodeGang/recommendation-app/wiki/Kriterien)
 
-### Entwurf
+### 2. Entwurf
