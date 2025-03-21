@@ -2,7 +2,7 @@
 
 ### 1. Analyse
 
-- [Zielsetzung](https://github.com/SpaghettiCodeGang/trylater/wiki/Zielsetzung)
+- [Zielbestimmungen](https://github.com/SpaghettiCodeGang/trylater/wiki/Zielbestimmungen)
 
 ### 2. Entwurf
 
