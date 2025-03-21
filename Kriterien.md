@@ -30,6 +30,13 @@
 - Der Benutzer kann Empfehlungen an Freunde und Gruppen senden.
 - Der Benutzer kann Empfehlungen an sich selbst senden.
 - Der Benutzer kann für seine Empfehlungen aus Kategoriespezifischen Tags auswählen.
+- Der Benutzer bekommt von seinen Freunden geteilte Empfehlungen angezeigt.
+- Der Benutzer kann sich durch Hochwischen die Details der Empfehlungen anzeigen lassen.
+- Der Benutzer kann Empfehlungen durch Linkswischen ablehnen.
+- Der Benutzer kann Empfehlungen durch Rechtswischen annehmen.
+- Der Benutzer kann seine angenommenen Empfehlungen einsehen.
+- Angenommene Empfehlungen werden nach ihren Kategorien sortiert und gruppiert angezeigt.
+
 
 ### System
 - Das System gibt die verfügbaren Kategorien der Empfehlungen vor.
