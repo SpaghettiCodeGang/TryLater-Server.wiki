@@ -1,18 +1,19 @@
 ## Für UML-Diagramme
-https://online.visual-paradigm.com/de/diagrams/features/uml-tool/
-
+- [Visual Paradigm](https://online.visual-paradigm.com/de/diagrams/features/uml-tool/)
 
 ## Für Frontend
-?? React, Vite, css?
-
+- [Vite](https://vite.dev/)
+- [React](https://react.dev/)
+- [SCSS](https://sass-lang.com/)
 
 ## Für Backend
-https://spring.io/
-
+- [Spring Boot](https://spring.io/)
+- [MariaDB](https://mariadb.org/)
 
 ## Für UI-Design
-https://www.figma.com/de-de/
+- [Figma](https://www.figma.com/de-de/)
 
 ## Für Dokumentation
-https://github.com/SpaghettiCodeGang/recommendation-app/wiki/
-https://de.overleaf.com/
+- [Github-Wiki](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/)
+- [Github Kanban Board](https://github.com/orgs/SpaghettiCodeGang/projects/1/views/1)
+- [Overleaf](https://de.overleaf.com/)
