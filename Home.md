@@ -2,6 +2,6 @@
 
 ### 1. Analyse
 
-- [Kriterien](https://github.com/SpaghettiCodeGang/recommendation-app/wiki/Kriterien)
+- [Zielsetzung](https://github.com/SpaghettiCodeGang/recommendation-app/wiki/Zielsetzung)
 
 ### 2. Entwurf
