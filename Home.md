@@ -6,7 +6,7 @@
 
 ### 2. Entwurf
 
-- 
+- [Design Showcase](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Design-(Figma))
 
 ### 3. Technische Dokumentation
 
