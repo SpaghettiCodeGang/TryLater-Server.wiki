@@ -1,5 +1,3 @@
-# Kontakte API
-
 ## Übersicht
 
 | Methode | Pfad                | Beschreibung                            |
