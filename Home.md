@@ -9,6 +9,7 @@
 (Wie sieht die Systemstruktur aus? Wie kommunizieren Komponenten? Welche Endpunkte gibt es?)
 
 - [Design Showcase](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Design-(Figma))
+- [API-Schnittstellenübersicht](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/API%E2%80%90Schnittstellen%C3%BCbersicht)
 
 ### 3. Technische Dokumentation
 
