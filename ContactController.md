@@ -3,6 +3,7 @@
 | Methode | Pfad                | Beschreibung                            |
 |---------|---------------------|-----------------------------------------|
 | GET     | /api/contacts       | Kontakte des Nutzers abrufen            |
+| GET     | /api/contacts/[id}  | Kontakt des Nutzers nach id abrufen     |
 | POST    | /api/contacts       | Neue Kontaktanfrage stellen             |
 | PATCH   | /api/contacts/{id}  | Kontaktanfrage annehmen oder blockieren |
 | DELETE  | /api/contacts/{id}  | Kontakt oder Anfrage löschen            |
