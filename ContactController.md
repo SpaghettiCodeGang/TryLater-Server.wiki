@@ -38,7 +38,29 @@ Liefert alle Kontakte des angemeldeten Nutzers. Optional filterbar nach Status.
 ]
 ```
 
-### 2. POST /api/contacts
+### 2. GET /api/contacts/[id}
+
+**Beschreibung:**  
+Liefert einen bestimmten Kontakt zurück.
+
+**Antwort:**  
+`200 OK`
+
+```json
+[
+  {
+    "contactId": "abc123",
+    "status": "ACCEPTED",
+    "user": {
+      "id": "u456",
+      "username": "max123",
+      "displayname": "max456"
+    }
+  }
+]
+```
+
+### 3. POST /api/contacts
 
 **Beschreibung:**  
 Erstellt eine neue Kontaktanfrage an einen anderen Nutzer.
@@ -59,7 +81,7 @@ Erstellt eine neue Kontaktanfrage an einen anderen Nutzer.
 `404 Not Found` – User nicht gefunden
 `409 Conflict` – Kontakt existiert bereits
 
-### 1. PATCH /api/contacts
+### 4. PATCH /api/contacts
 
 **Beschreibung:**  
 Ändert den Kontaktstatus einer Kontaktanfrage. Über den Query-Parameter `status` kann die Kontaktanfrage angenommen oder blockiert werden.
@@ -78,7 +100,7 @@ Erstellt eine neue Kontaktanfrage an einen anderen Nutzer.
 }
 ```
 
-### 1. DELETE /api/contacts
+### 5. DELETE /api/contacts
 
 **Beschreibung:**  
 Löscht einen bestehenden Kontakt. Wird auch verwendet um Kontaktanfragen abzulehnen. 
