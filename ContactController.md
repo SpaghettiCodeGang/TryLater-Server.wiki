@@ -2,17 +2,17 @@
 
 | Methode | Pfad                | Beschreibung                            |
 |---------|---------------------|-----------------------------------------|
-| GET     | /api/contacts       | Kontakte des Nutzers abrufen            |
-| GET     | /api/contacts/[id}  | Kontakt des Nutzers nach id abrufen     |
-| POST    | /api/contacts       | Neue Kontaktanfrage stellen             |
-| PATCH   | /api/contacts/{id}  | Kontaktanfrage annehmen oder blockieren |
-| DELETE  | /api/contacts/{id}  | Kontakt oder Anfrage löschen            |
+| GET     | /api/contact        | Kontakte des Nutzers abrufen            |
+| GET     | /api/contact/[id}   | Kontakt des Nutzers nach id abrufen     |
+| POST    | /api/contact        | Neue Kontaktanfrage stellen             |
+| PATCH   | /api/contact/{id}   | Kontaktanfrage annehmen oder blockieren |
+| DELETE  | /api/contact/{id}   | Kontakt oder Anfrage löschen            |
 
 ---
 
 ## Details
 
-### 1. GET /api/contacts
+### 1. GET /api/contact
 
 **Beschreibung:**  
 Liefert alle Kontakte des angemeldeten Nutzers. Optional filterbar nach Status.
@@ -39,7 +39,7 @@ Liefert alle Kontakte des angemeldeten Nutzers. Optional filterbar nach Status.
 ]
 ```
 
-### 2. GET /api/contacts/{id}
+### 2. GET /api/contact/{id}
 
 **Beschreibung:**  
 Liefert einen bestimmten Kontakt zurück.
@@ -61,7 +61,7 @@ Liefert einen bestimmten Kontakt zurück.
 ]
 ```
 
-### 3. POST /api/contacts
+### 3. POST /api/contact
 
 **Beschreibung:**  
 Erstellt eine neue Kontaktanfrage an einen anderen Nutzer.
@@ -85,7 +85,7 @@ Erstellt eine neue Kontaktanfrage an einen anderen Nutzer.
 
 `409 Conflict` – Kontakt existiert bereits
 
-### 4. PATCH /api/contacts/{id}
+### 4. PATCH /api/contact/{id}
 
 **Beschreibung:**  
 Ändert den Kontaktstatus einer Kontaktanfrage. Über den Query-Parameter `status` kann die Kontaktanfrage angenommen oder blockiert werden.
@@ -104,7 +104,7 @@ Erstellt eine neue Kontaktanfrage an einen anderen Nutzer.
 }
 ```
 
-### 5. DELETE /api/contacts/{id}
+### 5. DELETE /api/contact/{id}
 
 **Beschreibung:**  
 Löscht einen bestehenden Kontakt. Wird auch verwendet um Kontaktanfragen abzulehnen. 
