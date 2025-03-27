@@ -78,8 +78,11 @@ Erstellt eine neue Kontaktanfrage an einen anderen Nutzer.
 `201 CREATED`
 
 **Fehlerfälle:**
+
 `400 Bad Request` – ungültige Eingabe
+
 `404 Not Found` – User nicht gefunden
+
 `409 Conflict` – Kontakt existiert bereits
 
 ### 4. PATCH /api/contacts/{id}
