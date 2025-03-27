@@ -5,7 +5,7 @@
 | GET     | /api/contact        | Kontakte des Nutzers abrufen            |
 | GET     | /api/contact/[id}   | Kontakt des Nutzers nach id abrufen     |
 | POST    | /api/contact        | Neue Kontaktanfrage stellen             |
-| PATCH   | /api/contact/{id}   | Kontaktanfrage annehmen oder blockieren |
+| PUT     | /api/contact/{id}   | Kontaktanfrage annehmen oder blockieren |
 | DELETE  | /api/contact/{id}   | Kontakt oder Anfrage löschen            |
 
 ---
@@ -85,7 +85,7 @@ Erstellt eine neue Kontaktanfrage an einen anderen Nutzer.
 
 `409 Conflict` – Kontakt existiert bereits
 
-### 4. PATCH /api/contact/{id}
+### 4. PUT /api/contact/{id}
 
 **Beschreibung:**  
 Ändert den Kontaktstatus einer Kontaktanfrage. Über den Query-Parameter `status` kann die Kontaktanfrage angenommen oder blockiert werden.
