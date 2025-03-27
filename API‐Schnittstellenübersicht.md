@@ -19,8 +19,8 @@ Alle API-Endpunkte (außer Login/Registrierung) sind durch Authentifizierung ges
 
 | Ressource          | Beschreibung                         | Dokumentation                             |
 |--------------------|--------------------------------------|-------------------------------------------|
-| Benutzer           | Verwaltung von Nutzerdaten           |                                           |
-| Kontakte | Verwaltung von Kontaktdaten |[ContactController](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/ContactController)  |
+| Benutzer | Verwaltung von Nutzerdaten | [UserController](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/UserController) |
+| Kontakte | Verwaltung von Kontaktdaten |[ContactController](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/ContactController) |
 | Authentifizierung  | Login, Logout                        |                                           |
 | ...                | Weitere folgen bei Bedarf            | –                                         |
 
