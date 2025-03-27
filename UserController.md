@@ -1,0 +1,116 @@
+## Übersicht
+
+| Methode | Pfad                | Beschreibung                            |
+|---------|---------------------|-----------------------------------------|
+| GET     | /api/user/me        | Eigene Benutzerdaten abfragen           |
+| GET     | /api/user/{id}      | Daten eines Nutzers nach id abrufen     |
+| GET     | /api/user/search    | Einen Nutzer nach Name oder Email suchen|
+| POST    | /api/user/me        | Benutzerkonto anlegen                   |
+| PUT     | /api/user/me        | Eigene Benutzerdaten aktualisieren      |
+| DELETE  | /api/user/me        | Benutzerkonto löschen                   |
+
+---
+
+## Details
+
+### 1. GET /api/user/me
+
+**Beschreibung:**  
+Liefert die eigenen Benutzerdaten zurück.
+
+**Antwort:**  
+`200 OK`
+
+```json
+{
+  "id": "abc123",
+  "userName": "max123",
+  "displayName":  "max456",
+  "email": "max@123.de",
+  "imgId": "abc123"
+}
+```
+
+### 2. GET /api/user/{id} | GET /api/user/search
+
+**Beschreibung:**  
+Liefert einen bestimmten Nutzer zurück.
+
+**Query-Parameter:**
+| Parameter | Typ   | Beschreibung       |
+|-----------|-------|--------------------|
+|  |  |  |
+
+**Antwort:**  
+`200 OK`
+
+```json
+[
+  {
+    "id": "abc123",
+    "userName": "max123",
+    "displayName":  "max456",
+    "imgId": "abc123"
+
+  }
+]
+```
+
+### 3. POST /api/user/me
+
+**Beschreibung:**  
+Erstellt ein neues Benutzerkonto.
+
+**Request Body:**
+
+```json
+{
+  "userName": "max123",
+  "displayName":  "max456",
+  "email": "max@123.de",
+  "password": "abc123"
+  "imgId": "abc123"
+}
+```
+
+**Antwort:**  
+`201 CREATED`
+
+**Fehlerfälle:**
+`400 Bad Request` – ungültige Eingabe
+`404 Not Found` – User nicht gefunden
+`409 Conflict` – Kontakt existiert bereits
+
+### 4. PUT /api/user/me
+
+**Beschreibung:**  
+Ändert die Benutzerdaten des eigenen Kontos.
+
+**Request Body:**
+
+```json
+{
+  "userName": "max123",
+  "displayName":  "max456",
+  "email": "max@123.de",
+  "password": "abc123"
+  "imgId": "abc123"
+}
+```
+
+**Antwort:**  
+`200 OK`
+
+```json
+{
+  "message": "Der Benutzer wurde erfolgreich aktualisiert."
+}
+```
+
+### 5. DELETE /api/user/me
+
+**Beschreibung:**  
+Löscht das eigene bestehende Benutzerkonto.
+
+**Antwort:**  
+`204 NO CONTENT`
