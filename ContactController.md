@@ -100,7 +100,7 @@ Erstellt eine neue Kontaktanfrage an einen anderen Nutzer.
 
 ```json
 {
-  "message": "Der Kontakt wurde erfolgreich angenommen."
+  "message": "Der Kontaktstatus wurde erfolgreich bearbeitet."
 }
 ```
 
