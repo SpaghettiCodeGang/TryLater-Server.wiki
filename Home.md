@@ -11,6 +11,7 @@
 (Wie sieht die Systemstruktur aus? Wie kommunizieren Komponenten? Welche Endpunkte gibt es?)
 
 - [Design Showcase](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Design-(Figma))
+- [Klassendiagramm mit Spring Boot](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Klassendiagramm-mit-Spring-Boot)
 - [API-Schnittstellenübersicht](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/API%E2%80%90Schnittstellen%C3%BCbersicht)
 
 ### 3. Technische Dokumentation
