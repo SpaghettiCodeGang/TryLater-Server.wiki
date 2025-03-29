@@ -7,18 +7,12 @@
 - Der Benutzer kann seine persönlichen Daten einsehen und ändern.
 - Der Benutzer kann andere Benutzer über ihren Namen eindeutig finden.
 - Der Benutzer kann ein Profilbild anlegen.
-- Der Benutzer kann Gruppen anlegen, betreten und verlassen.
 - Der Benutzer kann andere Benutzer als Freunde hinzufügen.
 - Der Benutzer kann andere Benutzer als Freunde entfernen.
 - Der Benutzer kann Freundesanfragen der anderen Benutzer annehmen.
 - Der Benutzer kann Freundesanfragen der anderen Benutzer ablehnen.
 - Der Benutzer kann andere Benutzer blockieren.
 - Der Benutzer kann sein Profil löschen.
-
-### Gruppen
-- Der Gruppenadministrator kann Gruppenmitglieder hinzufügen und entfernen.
-- Der Gruppenadministrator kann den Namen der Gruppe bearbeiten.
-- Der Gruppenadministrator kann das Profilbild der Gruppe bearbeiten.
 
 ### Empfehlungen
 - Der Benutzer kann Empfehlungen anlegen.
@@ -28,7 +22,7 @@
 - Der Benutzer kann ein Bild in seiner Empfehlung hinzufügen.
 - Der Benutzer kann eine URL für seine Empfehlung hinzufügen.
 - Der Benutzer muss eine Bewertung für seine Empfehlung hinzufügen.
-- Der Benutzer kann Empfehlungen an Freunde und Gruppen senden.
+- Der Benutzer kann Empfehlungen an Freunde senden.
 - Der Benutzer kann Empfehlungen an sich selbst senden.
 - Der Benutzer kann für seine Empfehlungen aus Kategoriespezifischen Tags auswählen.
 - Der Benutzer bekommt von seinen Freunden geteilte Empfehlungen angezeigt.
@@ -36,19 +30,29 @@
 - Der Benutzer kann Empfehlungen durch Linkswischen ablehnen.
 - Der Benutzer kann Empfehlungen durch Rechtswischen annehmen.
 - Der Benutzer kann seine angenommenen Empfehlungen einsehen.
-- Angenommene Empfehlungen werden nach ihren Kategorien sortiert und gruppiert angezeigt.
-
 
 ### System
+- Das System zeigt die angenommenen Empfehlungen nach ihren Kategorien sortiert und gruppiert an.
 - Das System gibt die verfügbaren Kategorien der Empfehlungen vor.
+- Das System gibt die verfügbaren Tag-Gruppen der Empfehlungen vor.
 - Das System gibt die verfügbaren Tags der Empfehlungen vor.
 - Das System legt Farben für die Kategorien fest.
 
-# Wunschkriterien
+## Wunschkriterien
+
+### Benutzer
 - Der Benutzer kann seine erstellten Empfehlungen einsehen.
 - Der Benutzer kann zwischen verschiedenen Farbthemen für seine Applikations-Ansicht wählen.
 - Der Benutzer kann eine Empfehlung der Kategorie "Location" über ein Kartenfenster präzise mit einem Ort verknüpfen.
 - Der Benutzer kann seine gespeicherten Empfehlungen mithilfe eines Filters explizit anhand ihrer optionalen Eigenschaften durchsuchen.
+- Der Benutzer kann Gruppen anlegen, betreten und verlassen.
+- Der Benutzer kann Empfehlungen an Gruppen senden.
 
-# Abgrenzungskriterien
+
+### Gruppen
+- Der Gruppenadministrator kann Gruppenmitglieder hinzufügen und entfernen.
+- Der Gruppenadministrator kann den Namen der Gruppe bearbeiten.
+- Der Gruppenadministrator kann das Profilbild der Gruppe bearbeiten.
+
+## Abgrenzungskriterien
 
