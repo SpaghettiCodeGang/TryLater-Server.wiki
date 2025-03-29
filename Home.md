@@ -5,6 +5,7 @@
 
 - [Zielbestimmungen](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Zielbestimmungen)
 - [Klassendiagramm](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Klassendiagramm)
+- [Use-Case-Diagramm](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Use%E2%80%90Case%E2%80%90Diagramm)
 
 ### 2. Entwurf
 (Wie sieht die Systemstruktur aus? Wie kommunizieren Komponenten? Welche Endpunkte gibt es?)
