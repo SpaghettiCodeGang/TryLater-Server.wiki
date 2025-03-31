@@ -7,10 +7,10 @@
 - Der Benutzer kann seine persönlichen Daten einsehen und ändern.
 - Der Benutzer kann andere Benutzer über ihren Namen eindeutig finden.
 - Der Benutzer kann ein Profilbild anlegen.
-- Der Benutzer kann andere Benutzer als Freunde hinzufügen.
-- Der Benutzer kann andere Benutzer als Freunde entfernen.
-- Der Benutzer kann Freundesanfragen der anderen Benutzer annehmen.
-- Der Benutzer kann Freundesanfragen der anderen Benutzer ablehnen.
+- Der Benutzer kann andere Benutzer als Kontakt hinzufügen.
+- Der Benutzer kann andere Benutzer als Kontakt entfernen.
+- Der Benutzer kann Kontaktanfragen der anderen Benutzer annehmen.
+- Der Benutzer kann Kontaktanfragen der anderen Benutzer ablehnen.
 - Der Benutzer kann andere Benutzer blockieren.
 - Der Benutzer kann sein Profil löschen.
 
@@ -22,10 +22,10 @@
 - Der Benutzer kann ein Bild in seiner Empfehlung hinzufügen.
 - Der Benutzer kann eine URL für seine Empfehlung hinzufügen.
 - Der Benutzer muss eine Bewertung für seine Empfehlung hinzufügen.
-- Der Benutzer kann Empfehlungen an Freunde senden.
+- Der Benutzer kann Empfehlungen an Kontakte senden.
 - Der Benutzer kann Empfehlungen an sich selbst senden.
 - Der Benutzer kann für seine Empfehlungen aus Kategoriespezifischen Tags auswählen.
-- Der Benutzer bekommt von seinen Freunden geteilte Empfehlungen angezeigt.
+- Der Benutzer bekommt von seinen Kontakten geteilte Empfehlungen angezeigt.
 - Der Benutzer kann sich durch Hochwischen die Details der Empfehlungen anzeigen lassen.
 - Der Benutzer kann Empfehlungen durch Linkswischen ablehnen.
 - Der Benutzer kann Empfehlungen durch Rechtswischen annehmen.
