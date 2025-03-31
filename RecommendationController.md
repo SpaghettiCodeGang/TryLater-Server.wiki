@@ -2,16 +2,16 @@
 
 | Methode | Pfad                | Beschreibung                            |
 |---------|---------------------|-----------------------------------------|
-| GET     | /api/recommendation        | Empfehlungen des Nutzers abrufen            |
+| GET     | /api/recommendation/assignment        | Empfehlungen des Nutzers abrufen            |
 | GET     | /api/recommendation/{id}   | Empfehlungen des Nutzers nach id abrufen     |
 | POST    | /api/recommendation        | Neue Empfehlung  erstellen             |
-| PUT     | /api/recommendation/{id}   | Empfehlung annehmen oder ablehnen |
+| PUT     | /api/recommendation/assignment{id}   | Empfehlung annehmen oder ablehnen |
 
 ---
 
 ## Details
 
-### 1. GET /api/recommendation
+### 1. GET /api/recommendation/assignment
 
 **Beschreibung:**  
 Liefert alle Empfehlungen des angemeldeten Nutzers zurück. Optional filterbar nach Status.
@@ -151,10 +151,6 @@ Erstellt eine neue Empfehlung und sendet sie an andere Nutzer.
 **Fehlerfälle:**
 
 `400 Bad Request` – ungültige Eingabe
-
-`404 Not Found` – User nicht gefunden
-
-`409 Conflict` – Kontakt existiert bereits
 
 ### 4. PUT /api/contact/{id}
 
