@@ -2,10 +2,10 @@
 
 | Methode | Pfad                | Beschreibung                            |
 |---------|---------------------|-----------------------------------------|
-| GET     | /api/recommendation/assignment        | Empfehlungen des Nutzers abrufen            |
-| GET     | /api/recommendation/{id}   | Empfehlungen des Nutzers nach id abrufen     |
-| POST    | /api/recommendation        | Neue Empfehlung  erstellen             |
-| PUT     | /api/recommendation/assignment{id}   | Empfehlung annehmen oder ablehnen |
+| GET     | /api/recommendation/assignment        | Empfehlungen des Nutzers abrufen             |
+| POST    | /api/recommendation                   | Neue Empfehlung  erstellen                   |
+| PUT     | /api/recommendation/assignment{id}    | Empfehlung annehmen                          |
+| DELETE  | /api/recommendation/assignment{id}    | Empfehlung ablehnen                          |
 
 ---
 
@@ -72,60 +72,7 @@ Liefert alle Empfehlungen des angemeldeten Nutzers zurück. Optional filterbar n
 ]
 ```
 
-### 2. GET /api/recommendation/{id}
-
-**Beschreibung:**  
-Liefert eine bestimmte Empfehlung zurück.
-
-**Antwort:**  
-`200 OK`
-
-```json
-[
-  {
-    "id": "abc123",
-    "title": "title123",
-    "description": "description123",
-    "imgId": "abc123",
-    "category": "RECIPE",
-    "creatorDisplayName": "max123"
-    "creatorId": "u123",
-    "status": "SENT",
-    "tagGroups": [
-      {
-        "tagGroupid": 1,
-        "tagGroupName": "Zubereitung",
-        "tags": [
-          {
-            "tagId": 1,
-	    "tagName": "schnell"
-          },
-          {
-	    "tagId": 2,
-	    "tagName": "wenig Zutaten"
-          }
-        ]
-      },
-      {
-        "tagGroupId": 2,
-        "tagGroupName": "Ernährungspräferenz",
-        "tags": [
-          {
-            "tagId": 3,
-	    "tagName": "vegan"
-          },
-          {
-            "tagId": 4,
-	    "tagName": "vegetarisch"
-          }
-        ]
-      }
-    ]
-  }
-]
-```
-
-### 3. POST /api/recommendation
+### 2. POST /api/recommendation
 
 **Beschreibung:**  
 Erstellt eine neue Empfehlung und sendet sie an andere Nutzer.
@@ -152,29 +99,24 @@ Erstellt eine neue Empfehlung und sendet sie an andere Nutzer.
 
 `400 Bad Request` – ungültige Eingabe
 
-### 4. PUT /api/contact/{id}
+### 3. PUT /api/recommendation/assignment/{id}
 
 **Beschreibung:**  
-Ändert den Kontaktstatus einer Kontaktanfrage. Über den Query-Parameter `status` kann die Kontaktanfrage angenommen oder blockiert werden.
-
-**Query-Parameter:**
-| Parameter | Typ   | Beschreibung       |
-|-----------|-------|--------------------|
-| status    | Enum  | `ACCEPTED`, `BLOCKED` |
+Ändert den Zuordnungsstatus einer Empfehlung von SENT auf ACCEPTED 
 
 **Antwort:**  
 `200 OK`
 
 ```json
 {
-  "message": "Der Kontaktstatus wurde erfolgreich bearbeitet."
+  "message": "Der Zuordnungsstatus wurde erfolgreich bearbeitet."
 }
 ```
 
-### 5. DELETE /api/contact/{id}
+### 4. DELETE /api/recommendation/assignment/{id}
 
 **Beschreibung:**  
-Löscht einen bestehenden Kontakt. Wird auch verwendet um Kontaktanfragen abzulehnen. 
+Lehnt eine Empfehlung endgültig ab. Die Empfehlungszuordnung wird endgültig gelöscht.
 
 **Antwort:**  
 `204 NO CONTENT`
