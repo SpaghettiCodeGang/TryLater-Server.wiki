@@ -44,11 +44,10 @@
 - Der Benutzer kann zwischen verschiedenen Farbthemen für seine Applikations-Ansicht wählen.
 - Der Benutzer kann eine Empfehlung der Kategorie "Location" über ein Kartenfenster präzise mit einem Ort verknüpfen.
 - Der Benutzer kann seine gespeicherten Empfehlungen mithilfe eines Filters explizit anhand ihrer optionalen Eigenschaften durchsuchen.
-- Der Benutzer kann Gruppen anlegen, betreten und verlassen.
-- Der Benutzer kann Empfehlungen an Gruppen senden.
-
 
 ### Gruppen
+- Der Benutzer kann Gruppen anlegen, betreten und verlassen.
+- Der Benutzer kann Empfehlungen an Gruppen senden.
 - Der Gruppenadministrator kann Gruppenmitglieder hinzufügen und entfernen.
 - Der Gruppenadministrator kann den Namen der Gruppe bearbeiten.
 - Der Gruppenadministrator kann das Profilbild der Gruppe bearbeiten.
