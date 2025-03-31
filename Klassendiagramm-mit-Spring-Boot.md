@@ -1,8 +1,11 @@
 ## Nutzer
-![Class_User](https://github.com/user-attachments/assets/b1a182ca-161e-4059-8ece-8051c2344108)
+![Class_User](https://github.com/user-attachments/assets/88eab52d-a003-4cab-a317-e4ecd8d12f10)
 
 ## Kontakt
-![Class_Contact](https://github.com/user-attachments/assets/89f56afa-c138-46da-b6e8-b5002560d3a7)
+![Class_Contact](https://github.com/user-attachments/assets/231ea32d-7759-4c10-8d46-c14500dc0c69)
 
 ## Empfehlungen
-coming soon...
+![Class_Recommendation](https://github.com/user-attachments/assets/c388bf66-dd33-45ce-b029-0d6af8e7109a)
+
+## Gesamte Anwendung
+![Class_TryLater](https://github.com/user-attachments/assets/287b4308-3a74-4714-87c5-4e47f2fbf662)
