@@ -31,6 +31,7 @@ Liefert alle Empfehlungen des angemeldeten Nutzers zurück. Optional filterbar n
     "title": "title123",
     "description": "description123",
     "imgId": "abc123",
+    "rating": 3,
     "category": "RECIPE",
     "creatorDisplayName": "max123"
     "creatorId": "u123",
