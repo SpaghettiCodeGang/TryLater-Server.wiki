@@ -36,7 +36,6 @@
 - Das System gibt die verfügbaren Kategorien der Empfehlungen vor.
 - Das System gibt die verfügbaren Tag-Gruppen der Empfehlungen vor.
 - Das System gibt die verfügbaren Tags der Empfehlungen vor.
-- Das System legt Farben für die Kategorien fest.
 
 ## Wunschkriterien
 
@@ -54,5 +53,9 @@
 - Der Gruppenadministrator kann den Namen der Gruppe bearbeiten.
 - Der Gruppenadministrator kann das Profilbild der Gruppe bearbeiten.
 
+### Admin
+- Der Admin kann, Kategorien, Tag-Gruppen und Tags erstellen.
+
 ## Abgrenzungskriterien
+- Kein Messenger, Kein Austausch von Nachrichten
 
