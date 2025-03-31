@@ -53,7 +53,7 @@
 - Der Gruppenadministrator kann das Profilbild der Gruppe bearbeiten.
 
 ### Admin
-- Der Admin kann, Kategorien, Tag-Gruppen und Tags erstellen.
+- Der Admin kann, Kategorien, Tag-Gruppen und Tags auf einem Admin-Board erstellen.
 
 ## Abgrenzungskriterien
 - Kein Messenger, Kein Austausch von Nachrichten
