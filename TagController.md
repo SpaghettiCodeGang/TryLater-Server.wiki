@@ -24,30 +24,30 @@ Liefert alle verfügbaren Tags in Tag-Gruppen einer bestimmten Kategorie zurück
 ```json
 [
   {
-    "groupName": "Zubereitung",
-    "id": 1
+    "tagGroupId": 1
+    "tagGroupName": "Zubereitung",
     "tags": [
       {
-        "id": 1,
-	"label": "schnell"
+        "tagId": 1,
+	"tagName": "schnell"
       },
       {
-	"id": 2,
-	"label": "wenig Zutaten"
+	"tagId": 2,
+	"tagName": "wenig Zutaten"
       }
     ]
   },
   {
-    "groupName": "Ernährungspräferenz",
-    "id": 2
+    "tagGroupid": 2,
+    "tagGroupName": "Ernährungspräferenz",
     "tags": [
       {
-        "id": 3,
-	"label": "vegan"
+        "tagId": 3,
+	"tagName": "vegan"
       },
       {
-        "id": 4,
-	"label": "vegetarisch"
+        "tagId": 4,
+	"tagName": "vegetarisch"
       }
     ]
   }
