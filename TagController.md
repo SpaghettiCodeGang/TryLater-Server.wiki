@@ -53,3 +53,5 @@ Liefert alle verfügbaren Tags in Tag-Gruppen einer bestimmten Kategorie zurück
   }
 ]
 ```
+
+Weitere Routen für Erstellung und Bearbeitung der Tags folgen.
