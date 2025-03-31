@@ -34,20 +34,48 @@ Liefert alle Empfehlungen des angemeldeten Nutzers zurück. Optional filterbar n
     "category": "RECIPE",
     "creatorDisplayName": "max123"
     "creatorId": "u123",
-    "status": "SENT"
-    "user": {
-      "id": "u456",
-      "username": "max123",
-      "displayname": "max456"
-    }
+    "status": "SENT",
+    "tagGroups": [
+      {
+        "tagGroupid": 1,
+        "tagGroupName": "Zubereitung",
+        "tags": [
+          {
+            "tagId": 1,
+	    "tagName": "schnell"
+          },
+          {
+	    "tagId": 2,
+	    "tagName": "wenig Zutaten"
+          }
+        ]
+      },
+      {
+        "tagGroupId": 2,
+        "tagGroupName": "Ernährungspräferenz",
+        "tags": [
+          {
+            "tagId": 3,
+	    "tagName": "vegan"
+          },
+          {
+            "tagId": 4,
+	    "tagName": "vegetarisch"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    ...
   }
 ]
 ```
 
-### 2. GET /api/contact/{id}
+### 2. GET /api/recommendation/{id}
 
 **Beschreibung:**  
-Liefert einen bestimmten Kontakt zurück.
+Liefert eine bestimmte Empfehlung zurück.
 
 **Antwort:**  
 `200 OK`
@@ -55,28 +83,66 @@ Liefert einen bestimmten Kontakt zurück.
 ```json
 [
   {
-    "contactId": "abc123",
-    "status": "ACCEPTED",
-    "user": {
-      "id": "u456",
-      "username": "max123",
-      "displayname": "max456"
-    }
+    "id": "abc123",
+    "title": "title123",
+    "description": "description123",
+    "imgId": "abc123",
+    "category": "RECIPE",
+    "creatorDisplayName": "max123"
+    "creatorId": "u123",
+    "status": "SENT",
+    "tagGroups": [
+      {
+        "tagGroupid": 1,
+        "tagGroupName": "Zubereitung",
+        "tags": [
+          {
+            "tagId": 1,
+	    "tagName": "schnell"
+          },
+          {
+	    "tagId": 2,
+	    "tagName": "wenig Zutaten"
+          }
+        ]
+      },
+      {
+        "tagGroupId": 2,
+        "tagGroupName": "Ernährungspräferenz",
+        "tags": [
+          {
+            "tagId": 3,
+	    "tagName": "vegan"
+          },
+          {
+            "tagId": 4,
+	    "tagName": "vegetarisch"
+          }
+        ]
+      }
+    ]
   }
 ]
 ```
 
-### 3. POST /api/contact
+### 3. POST /api/recommendation
 
 **Beschreibung:**  
-Erstellt eine neue Kontaktanfrage an einen anderen Nutzer.
+Erstellt eine neue Empfehlung und sendet sie an andere Nutzer.
 
 **Request Body:**
 
 ```json
 {
-  "targetUserId": "u456"
+  "title": "Veganes Curry123",
+  "description": "Lecker und schnell!",
+  "url": "www.leckeres-und-schnelles-veganes-curry.de",
+  "imgId": "abc123",
+  "category": "RECIPE",
+  "receiverIds": [2, 3],
+  "tagIds": [1, 3, 4]
 }
+
 ```
 
 **Antwort:**  
