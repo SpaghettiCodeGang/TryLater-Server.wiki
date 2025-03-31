@@ -17,3 +17,4 @@
 ### 3. Technische Dokumentation
 
 - [Tools und Technik](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Tools-Technik)
+- [Git-Konventionen](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Git-Konventionen)
