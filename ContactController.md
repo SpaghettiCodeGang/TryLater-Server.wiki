@@ -96,15 +96,21 @@ Erstellt eine neue Kontaktanfrage an einen anderen Nutzer.
 
 `404 Not Found` – User nicht gefunden
 
-### 4. PUT /api/contact/{id}
+### 4. PATCH /api/contact/{id}
 
 **Beschreibung:**  
-Ändert den Kontaktstatus einer Kontaktanfrage. Über den Query-Parameter `status` kann die Kontaktanfrage angenommen oder blockiert werden.
+Ändert den Kontaktstatus einer Kontaktanfrage. Dafür muss im Body das entsprechende Enum mitgeschickt werden.
 
-**Query-Parameter:**
-| Parameter | Typ   | Beschreibung       |
+| Key       | Typ   | Value              |
 |-----------|-------|--------------------|
-| status    | Enum  | `ACCEPTED`, `BLOCKED` |
+| contactStatus    | Enum  | `ACCEPTED`, `BLOCKED` |
+
+**Request Body:**
+```json
+{
+  "contactStatus": "ACCEPTED",
+}
+```
 
 **Antwort:**  
 `200 OK`
