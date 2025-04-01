@@ -33,6 +33,8 @@ Liefert die eigenen Benutzerdaten zurück.
 
 **Fehlerfälle:**
 
+`401 Unauthorized` – Benutzer nicht angemeldet
+
 `404 Not Found` – Benutzer nicht gefunden
 
 ### 2. GET /api/user/{id} | GET /api/user/search
@@ -61,6 +63,8 @@ Liefert einen bestimmten Nutzer zurück.
 ```
 
 **Fehlerfälle:**
+
+`401 Unauthorized` – Benutzer nicht angemeldet
 
 `404 Not Found` – Benutzer nicht gefunden
 
@@ -117,6 +121,8 @@ Erstellt ein neues Benutzerkonto.
 
 **Fehlerfälle:**
 
+`401 Unauthorized` – Benutzer nicht angemeldet
+
 `404 Not Found` – Benutzer nicht gefunden
 
 ### 5. DELETE /api/user/me
@@ -128,5 +134,7 @@ Löscht das eigene bestehende Benutzerkonto.
 `204 NO CONTENT`
 
 **Fehlerfälle:**
+
+`401 Unauthorized` – Benutzer nicht angemeldet
 
 `404 Not Found` – Benutzer nicht gefunden
