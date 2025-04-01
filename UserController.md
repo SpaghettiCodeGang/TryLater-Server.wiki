@@ -105,7 +105,6 @@ Erstellt ein neues Benutzerkonto.
   "userName": "max123",
   "displayName":  "max456",
   "email": "max@123.de",
-  "password": "abc123"
   "imgId": "abc123"
 }
 ```
