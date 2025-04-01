@@ -31,6 +31,10 @@ Liefert die eigenen Benutzerdaten zurück.
 }
 ```
 
+**Fehlerfälle:**
+
+`404 Not Found` – Benutzer nicht gefunden
+
 ### 2. GET /api/user/{id} | GET /api/user/search
 
 **Beschreibung:**  
@@ -56,6 +60,10 @@ Liefert einen bestimmten Nutzer zurück.
 ]
 ```
 
+**Fehlerfälle:**
+
+`404 Not Found` – Benutzer nicht gefunden
+
 ### 3. POST /api/user/me
 
 **Beschreibung:**  
@@ -77,9 +85,9 @@ Erstellt ein neues Benutzerkonto.
 `201 CREATED`
 
 **Fehlerfälle:**
+
 `400 Bad Request` – ungültige Eingabe
-`404 Not Found` – User nicht gefunden
-`409 Conflict` – Kontakt existiert bereits
+
 
 ### 4. PUT /api/user/me
 
@@ -107,6 +115,10 @@ Erstellt ein neues Benutzerkonto.
 }
 ```
 
+**Fehlerfälle:**
+
+`404 Not Found` – Benutzer nicht gefunden
+
 ### 5. DELETE /api/user/me
 
 **Beschreibung:**  
@@ -114,3 +126,7 @@ Löscht das eigene bestehende Benutzerkonto.
 
 **Antwort:**  
 `204 NO CONTENT`
+
+**Fehlerfälle:**
+
+`404 Not Found` – Benutzer nicht gefunden
