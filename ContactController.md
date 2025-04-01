@@ -80,7 +80,7 @@ Erstellt eine neue Kontaktanfrage an einen anderen Nutzer.
 ```json
 {
   "contactId": "abc123",
-  "contactStatus": "ACCEPTED",
+  "contactStatus": "PENDING",
   "contactPartner": {
     "id": "u456",
     "username": "max123",
