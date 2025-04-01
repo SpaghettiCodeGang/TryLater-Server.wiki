@@ -121,6 +121,7 @@ Erstellt ein neues Benutzerkonto.
   "email": "max@123.de",
   "imgId": "abc123"
 }
+```
 
 **Fehlerfälle:**
 
