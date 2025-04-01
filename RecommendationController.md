@@ -90,7 +90,6 @@ Erstellt eine neue Empfehlung und sendet sie an andere Nutzer.
   "receiverIds": [2, 3],
   "tagIds": [1, 3, 4]
 }
-
 ```
 
 **Antwort:**  
@@ -100,7 +99,7 @@ Erstellt eine neue Empfehlung und sendet sie an andere Nutzer.
 
 `400 Bad Request` – ungültige Eingabe
 
-### 3. PUT /api/recommendation/assignment/{id}
+### 3. PATCH /api/recommendation/assignment/{id}
 
 **Beschreibung:**  
 Ändert den Zuordnungsstatus einer Empfehlung von SENT auf ACCEPTED 
@@ -110,7 +109,45 @@ Erstellt eine neue Empfehlung und sendet sie an andere Nutzer.
 
 ```json
 {
-  "message": "Der Zuordnungsstatus wurde erfolgreich bearbeitet."
+  "id": "abc123",
+  "title": "title123",
+  "description": "description123",
+  "imgId": "abc123",
+  "rating": 3,
+  "category": "RECIPE",
+  "creatorDisplayName": "max123"
+  "creatorId": "u123",
+  "status": "ACCEPTED",
+  "tagGroups": [
+    {
+      "tagGroupid": 1,
+      "tagGroupName": "Zubereitung",
+      "tags": [
+        {
+          "tagId": 1,
+          "tagName": "schnell"
+        },
+        {
+	  "tagId": 2,
+	  "tagName": "wenig Zutaten"
+        }
+      ]
+    },
+    {
+      "tagGroupId": 2,
+      "tagGroupName": "Ernährungspräferenz",
+      "tags": [
+        {
+          "tagId": 3,
+          "tagName": "vegan"
+        },
+        {
+          "tagId": 4,
+	  "tagName": "vegetarisch"
+        }
+      ]
+    }
+  ]
 }
 ```
 
