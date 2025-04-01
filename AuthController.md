@@ -28,7 +28,11 @@ Der Benutzer kann sich entweder mit seinem Benutzernamen oder seiner Email-Adres
 
 ```json
 {
-  "message": "Anmeldung erfolgreich.",
+  "id": "abc123",
+  "userName": "max123",
+  "displayName":  "max456",
+  "email": "max@123.de",
+  "imgId": "abc123"
 }
 ```
 
