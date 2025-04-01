@@ -93,10 +93,10 @@ Erstellt ein neues Benutzerkonto.
 `400 Bad Request` – ungültige Eingabe
 
 
-### 4. PUT /api/user/me
+### 4. PATCH /api/user/me
 
 **Beschreibung:**  
-Ändert die Benutzerdaten des eigenen Kontos.
+Ändert die Benutzerdaten des eigenen Kontos. Es können einzelne oder alle Felder geändert werden.
 
 **Request Body:**
 
