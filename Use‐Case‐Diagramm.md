@@ -3,3 +3,7 @@
 
 ## Kontakt erstellen
 ![Use_Case_Contact](https://github.com/user-attachments/assets/0b1df4c1-3edc-4021-bf60-0a478435128a)
+
+## Empfehlung erstellen, versenden und betrachten
+
+![Use_Case_Recommendation](https://github.com/user-attachments/assets/ca738489-908a-4403-95fa-2f3722030515)
