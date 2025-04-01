@@ -104,6 +104,14 @@ Erstellt eine neue Empfehlung und sendet sie an andere Nutzer.
 **Beschreibung:**  
 Ändert den Zuordnungsstatus einer Empfehlung von SENT auf ACCEPTED 
 
+**Request Body:**
+
+```json
+{
+  "status": "ACCEPTED",
+}
+```
+
 **Antwort:**  
 `200 OK`
 
