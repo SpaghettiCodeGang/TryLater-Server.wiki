@@ -29,11 +29,12 @@ Liefert alle Kontakte des angemeldeten Nutzers. Optional filterbar nach Status.
 [
   {
     "contactId": "abc123",
-    "status": "PENDING",
-    "user": {
+    "contactStatus": "PENDING",
+    "contactPartner": {
       "id": "u456",
       "username": "max123",
-      "displayname": "max456"
+      "displayname": "max456",
+      "imgPath": "/assets/user.webp"
     }
   }
 ]
@@ -48,17 +49,16 @@ Liefert einen bestimmten Kontakt zurück.
 `200 OK`
 
 ```json
-[
-  {
-    "contactId": "abc123",
-    "status": "ACCEPTED",
-    "user": {
-      "id": "u456",
-      "username": "max123",
-      "displayname": "max456"
-    }
+{
+  "contactId": "abc123",
+  "contactStatus": "ACCEPTED",
+  "contactPartner": {
+    "id": "u456",
+    "username": "max123",
+    "displayname": "max456"
+    "imgPath": "/assets/user.webp"
   }
-]
+}
 ```
 
 ### 3. POST /api/contact
@@ -77,13 +77,24 @@ Erstellt eine neue Kontaktanfrage an einen anderen Nutzer.
 **Antwort:**  
 `201 CREATED`
 
+```json
+{
+  "contactId": "abc123",
+  "contactStatus": "ACCEPTED",
+  "contactPartner": {
+    "id": "u456",
+    "username": "max123",
+    "displayname": "max456"
+    "imgPath": "/assets/user.webp"
+  }
+}
+```
+
 **Fehlerfälle:**
 
 `400 Bad Request` – ungültige Eingabe
 
 `404 Not Found` – User nicht gefunden
-
-`409 Conflict` – Kontakt existiert bereits
 
 ### 4. PUT /api/contact/{id}
 
@@ -100,9 +111,22 @@ Erstellt eine neue Kontaktanfrage an einen anderen Nutzer.
 
 ```json
 {
-  "message": "Der Kontaktstatus wurde erfolgreich bearbeitet."
+  "contactId": "abc123",
+  "contactStatus": "ACCEPTED",
+  "contactPartner": {
+    "id": "u456",
+    "username": "max123",
+    "displayname": "max456"
+    "imgPath": "/assets/user.webp"
+  }
 }
 ```
+
+**Fehlerfälle:**
+
+`400 Bad Request` – ungültige Eingabe
+
+`404 Not Found` – User nicht gefunden
 
 ### 5. DELETE /api/contact/{id}
 
