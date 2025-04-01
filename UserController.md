@@ -115,9 +115,12 @@ Erstellt ein neues Benutzerkonto.
 
 ```json
 {
-  "message": "Der Benutzer wurde erfolgreich aktualisiert."
+  "id": "abc123",
+  "userName": "max123",
+  "displayName":  "max456",
+  "email": "max@123.de",
+  "imgId": "abc123"
 }
-```
 
 **Fehlerfälle:**
 
