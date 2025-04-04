@@ -3,6 +3,7 @@
 ### 1. Analyse (13.03.2025 - 31. 03.2025)
 (Was soll das System tun? Wer sind die Akteure? Welche fachlichen Abläufe gibt es?)
 
+- [Pitch](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Pitch)
 - [Zielbestimmungen](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Zielbestimmungen)
 - [Klassendiagramm](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Klassendiagramm)
 - [Use-Case-Diagramm](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Use%E2%80%90Case%E2%80%90Diagramm)
