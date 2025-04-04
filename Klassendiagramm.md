@@ -1,1 +1,1 @@
-![Class_TryLater](https://github.com/user-attachments/assets/e24e6efe-526e-4472-b5de-5ed042f22d56)
+![Class_Pflichtenheft](https://github.com/user-attachments/assets/020544da-58d8-4391-9794-0dc80a72906b)
