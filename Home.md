@@ -1,6 +1,6 @@
 ## Inhaltsverzeichnis
 
-### 1. Analyse (18.03.2025 - *)
+### 1. Analyse (18.03.2025 - 01.04.2025)
 (Was soll das System tun? Wer sind die Akteure? Welche fachlichen Abläufe gibt es?)
 
 - [Pitch](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Pitch)
