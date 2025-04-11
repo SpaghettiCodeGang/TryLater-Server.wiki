@@ -7,5 +7,8 @@
 ## Empfehlungen
 ![Class_Recommendation](https://github.com/user-attachments/assets/288a0368-dade-43d4-a7d8-478e7852492b)
 
+## Bilder
+![Class_Images]("https://github.com/user-attachments/assets/96409f39-11fc-4292-b3ab-301e2c33d337")
+
 ## Gesamte Anwendung
 ![Class_TryLater](https://github.com/user-attachments/assets/c8972f4f-0588-41e8-afc3-1d1973becbb5)
