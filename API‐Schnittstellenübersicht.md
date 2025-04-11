@@ -24,7 +24,7 @@ Alle API-Endpunkte (außer Login/Registrierung) sind durch Authentifizierung ges
 | Kontakte | Verwaltung von Kontaktdaten |[ContactController](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/ContactController) |
 | Empfehlungen | Verwaltung von Empfehlungen | [RecommendationController](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/RecommendationController) |
 | Tags | Verwaltung von Tags, Tag-Gruppen und Kategorien | [TagController](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/TagController) |
-| Bilder | Hochladen und Löschen von Bildern | [ImageController](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/ImageUploadController)
+| Bilder | Hochladen und Löschen von Bildern | [ImageUploadController](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/ImageUploadController)
 | ...                | Weitere folgen bei Bedarf            | –                                         |
 
 ---
