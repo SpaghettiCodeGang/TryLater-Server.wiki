@@ -1,6 +1,5 @@
 ## Für UML-Diagramme
 - [PlantUML](https://plantuml.com/de/)
-- [Visual Paradigm](https://online.visual-paradigm.com/de/diagrams/features/uml-tool/)
 
 ## Für Frontend
 - [Vite](https://vite.dev/)
@@ -9,6 +8,8 @@
 - [Bootstrap](https://getbootstrap.com/)
 
 ## Für Backend
+- [IntelliJ IDEA 2024.3.5 (Ultimate Edition)](https://www.jetbrains.com/idea/)
+- [Postman - Version 11.40.4](https://www.postman.com/)
 - [Spring Boot](https://spring.io/)
 - [H2 Datenbank (Development)](https://www.h2database.com/html/main.html)
 - [PostgreSQL Datenbank (Production)](https://www.postgresql.org/)
