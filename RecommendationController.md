@@ -4,7 +4,7 @@
 |---------|---------------------|-----------------------------------------|
 | GET     | /api/recommendation/assignment        | Empfehlungen des Nutzers abrufen             |
 | POST    | /api/recommendation                   | Neue Empfehlung  erstellen                   |
-| PUT     | /api/recommendation/assignment{id}    | Empfehlung annehmen                          |
+| PATCH     | /api/recommendation/assignment{id}    | Empfehlung annehmen                          |
 | DELETE  | /api/recommendation/assignment{id}    | Empfehlung ablehnen                          |
 
 ---
