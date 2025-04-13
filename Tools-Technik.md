@@ -2,17 +2,22 @@
 - [PlantUML](https://plantuml.com/de/)
 
 ## Für Frontend
-- [Vite](https://vite.dev/)
-- [React](https://react.dev/)
-- [SCSS](https://sass-lang.com/)
-- [Bootstrap](https://getbootstrap.com/)
+- [Vite 6.2.0](https://vite.dev/)
+- [React 19.0.0](https://react.dev/)
+- [SCSS 1.86.0](https://sass-lang.com/)
+- [Bootstrap 5.3.3](https://getbootstrap.com/)
+
+- [WebStorm 2024.3.5](https://www.jetbrains.com/de-de/webstorm/)
 
 ## Für Backend
-- [IntelliJ IDEA 2024.3.5 (Ultimate Edition)](https://www.jetbrains.com/idea/)
-- [Postman - Version 11.40.4](https://www.postman.com/)
-- [Spring Boot](https://spring.io/)
+- [JDK 21 (Java Development Kit)](https://www.oracle.com/de/java/technologies/downloads/#java21)
+- [Spring Boot 3.4.4](https://spring.io/)
 - [H2 Datenbank (Development)](https://www.h2database.com/html/main.html)
 - [PostgreSQL Datenbank (Production)](https://www.postgresql.org/)
+
+- [IntelliJ IDEA 2024.3.5 (Ultimate Edition)](https://www.jetbrains.com/idea/)
+- [Postman 11.40.4](https://www.postman.com/)
+- [Insomnia 10.3.1](https://insomnia.rest/)
 
 ## Für UI-Design
 - [Figma](https://www.figma.com/de-de/)
