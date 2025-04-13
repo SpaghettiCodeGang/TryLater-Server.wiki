@@ -2,7 +2,6 @@
 
 ### Benutzer
 - Der Benutzer kann sich am System registrieren.
-- Der Benutzer muss sich nach Registrierung über Bestätigungslink in einer Mail verifizieren.
 - Der Benutzer kann sich am System anmelden und abmelden.
 - Der Benutzer kann seine persönlichen Daten einsehen und ändern.
 - Der Benutzer kann andere Benutzer über ihren Namen eindeutig finden.
@@ -40,11 +39,12 @@
 ## Wunschkriterien
 
 ### Benutzer
+- Der Benutzer muss sich nach Registrierung über Bestätigungslink in einer Mail verifizieren.
 - Der Benutzer kann seine erstellten Empfehlungen einsehen.
 - Der Benutzer kann zwischen verschiedenen Farbthemen für seine Applikations-Ansicht wählen.
 - Der Benutzer kann eine Empfehlung der Kategorie "Location" über ein Kartenfenster präzise mit einem Ort verknüpfen.
 - Der Benutzer kann seine gespeicherten Empfehlungen mithilfe eines Filters explizit anhand ihrer optionalen Eigenschaften durchsuchen.
-- Der Benutzer kann seine Anmeldedten an seine Mailadresse anfordern, wenn er sein Passwort vergessen hat.
+- Der Benutzer kann seine Anmeldedaten an seine Mailadresse anfordern, wenn er sein Passwort vergessen hat.
 
 ### Gruppen
 - Der Benutzer kann Gruppen anlegen, betreten und verlassen.
