@@ -1,7 +1,7 @@
 ## Branches 
 
 - Neue Branches werden immer vom main-Branch erstellt. Vor dem Abzweigen sollte ein aktueller Pull (git pull) durchgeführt werden.
-- Branch-Namen folgen dem Schema: Tickername-<Ticketnummer> 
+- Branch-Namen folgen dem Schema: Ticketname-<Ticketnummer> 
 > Bspw: Tolles-neues-Feature-30
 
 ## Commit
