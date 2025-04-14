@@ -6,7 +6,7 @@
 | GET     | /api/user/{id}      | Daten eines Nutzers nach id abrufen     |
 | GET     | /api/user/search    | Einen Nutzer nach Name oder Email suchen|
 | POST    | /api/user/me        | Benutzerkonto anlegen                   |
-| PUT     | /api/user/me        | Eigene Benutzerdaten aktualisieren      |
+| PATCH   | /api/user/me        | Eigene Benutzerdaten aktualisieren      |
 | DELETE  | /api/user/me        | Benutzerkonto löschen                   |
 
 ---
@@ -27,7 +27,7 @@ Liefert die eigenen Benutzerdaten zurück.
   "userName": "max123",
   "displayName":  "max456",
   "email": "max@123.de",
-  "imgId": "abc123"
+  "imgPath": "abc123"
 }
 ```
 
@@ -56,7 +56,7 @@ Liefert einen bestimmten Nutzer zurück.
     "id": "abc123",
     "userName": "max123",
     "displayName":  "max456",
-    "imgId": "abc123"
+    "imgPath": "abc123"
 
   }
 ]
@@ -105,8 +105,9 @@ Erstellt ein neues Benutzerkonto.
   "userName": "max123",
   "displayName":  "max456",
   "email": "max@123.de",
-  "password": "abc123"
-  "imgId": "abc123"
+  "currentPassword": "abc123",
+  "newPassword": "abc123"
+  "imgPath": "abc123"
 }
 ```
 
@@ -119,7 +120,7 @@ Erstellt ein neues Benutzerkonto.
   "userName": "max123",
   "displayName":  "max456",
   "email": "max@123.de",
-  "imgId": "abc123"
+  "imgPath": "abc123"
 }
 ```
 
