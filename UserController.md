@@ -57,7 +57,6 @@ Liefert einen bestimmten Nutzer zurück.
     "userName": "max123",
     "displayName":  "max456",
     "imgPath": "abc123"
-
   }
 ]
 ```
