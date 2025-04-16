@@ -39,7 +39,6 @@ Liefert alle Empfehlungen des angemeldeten Nutzers zurück. Optional filterbar n
     "assignmentId": "abc123",
     "tagGroups": [
       {
-        "tagGroupid": 1,
         "tagGroupName": "Zubereitung",
         "tags": [
           {
@@ -53,7 +52,6 @@ Liefert alle Empfehlungen des angemeldeten Nutzers zurück. Optional filterbar n
         ]
       },
       {
-        "tagGroupId": 2,
         "tagGroupName": "Ernährungspräferenz",
         "tags": [
           {
