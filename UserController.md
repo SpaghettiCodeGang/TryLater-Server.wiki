@@ -45,7 +45,7 @@ Liefert einen bestimmten Nutzer zurück.
 **Query-Parameter:**
 | Parameter | Typ   | Beschreibung       |
 |-----------|-------|--------------------|
-|  |  |  |
+| user | String | `username` `email` |
 
 **Antwort:**  
 `200 OK`
