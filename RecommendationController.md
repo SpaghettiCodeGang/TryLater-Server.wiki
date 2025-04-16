@@ -35,7 +35,8 @@ Liefert alle Empfehlungen des angemeldeten Nutzers zurück. Optional filterbar n
     "category": "RECIPE",
     "creatorDisplayName": "max123"
     "creatorId": "u123",
-    "status": "SENT",
+    "assignmentStatus": "SENT",
+    "assignmentId": "abc123",
     "tagGroups": [
       {
         "tagGroupid": 1,
