@@ -35,8 +35,8 @@ Liefert alle Empfehlungen des angemeldeten Nutzers zurück. Optional filterbar n
     "category": "RECIPE",
     "creatorDisplayName": "max123"
     "creatorId": "u123",
-    "assignmentStatus": "SENT",
-    "assignmentId": "abc123",
+    "recommendationAssignmentStatus": "SENT",
+    "recommendationAssignmentId": "abc123",
     "tagGroups": [
       {
         "tagGroupName": "Zubereitung",
@@ -107,7 +107,7 @@ Erstellt eine neue Empfehlung und sendet sie an andere Nutzer.
 
 ```json
 {
-  "status": "ACCEPTED",
+  "recommendationAssignmentStatus": "ACCEPTED",
 }
 ```
 
@@ -124,8 +124,8 @@ Erstellt eine neue Empfehlung und sendet sie an andere Nutzer.
   "category": "RECIPE",
   "creatorDisplayName": "max123"
   "creatorId": "u123",
-  "assignmentStatus": "ACCEPTED",
-  "assignmentId": "abc123",
+  "recommendationAssignmentStatus": "ACCEPTED",
+  "recommendationAssignmentId": "abc123",
   "tagGroups": [
     {
       "tagGroupName": "Zubereitung",
