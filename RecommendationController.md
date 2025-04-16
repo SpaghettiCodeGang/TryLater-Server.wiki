@@ -124,10 +124,10 @@ Erstellt eine neue Empfehlung und sendet sie an andere Nutzer.
   "category": "RECIPE",
   "creatorDisplayName": "max123"
   "creatorId": "u123",
-  "status": "ACCEPTED",
+  "assignmentStatus": "ACCEPTED",
+  "assignmentId": "abc123",
   "tagGroups": [
     {
-      "tagGroupid": 1,
       "tagGroupName": "Zubereitung",
       "tags": [
         {
@@ -141,7 +141,6 @@ Erstellt eine neue Empfehlung und sendet sie an andere Nutzer.
       ]
     },
     {
-      "tagGroupId": 2,
       "tagGroupName": "Ernährungspräferenz",
       "tags": [
         {
