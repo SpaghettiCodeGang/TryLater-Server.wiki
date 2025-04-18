@@ -21,6 +21,7 @@ Liefert alle Kontakte des angemeldeten Nutzers. Optional filterbar nach Status.
 | Parameter | Typ   | Beschreibung       |
 |-----------|-------|--------------------|
 | status    | Enum  | `PENDING`, `ACCEPTED`, `BLOCKED` |
+| role      | String| `receiver`, `requester` |
 
 **Antwort:**  
 `200 OK`
