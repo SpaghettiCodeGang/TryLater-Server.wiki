@@ -15,7 +15,7 @@
 ### 1. GET /api/contact
 
 **Beschreibung:**  
-Liefert alle Kontakte des angemeldeten Nutzers. Optional filterbar nach Status.
+Liefert alle Kontakte des angemeldeten Nutzers. Filterbar nach Status und für PENDING nach Rolle.
 
 **Query-Parameter:**
 | Parameter | Typ   | Beschreibung       |
