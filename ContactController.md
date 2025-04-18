@@ -20,7 +20,7 @@ Liefert alle Kontakte des angemeldeten Nutzers. Optional filterbar nach Status.
 **Query-Parameter:**
 | Parameter | Typ   | Beschreibung       |
 |-----------|-------|--------------------|
-| status    | Enum  | `PENDING`, `ACCEPTED` |
+| status    | Enum  | `PENDING`, `ACCEPTED`, `BLOCKED` |
 
 **Antwort:**  
 `200 OK`
