@@ -5,7 +5,7 @@
 | GET     | /api/contact        | Kontakte des Nutzers abrufen            |
 | GET     | /api/contact/[id}   | Kontakt des Nutzers nach id abrufen     |
 | POST    | /api/contact        | Neue Kontaktanfrage stellen             |
-| PUT     | /api/contact/{id}   | Kontaktanfrage annehmen oder blockieren |
+| PATCH   | /api/contact/{id}   | Kontaktanfrage annehmen oder blockieren |
 | DELETE  | /api/contact/{id}   | Kontakt oder Anfrage löschen            |
 
 ---
