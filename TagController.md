@@ -2,13 +2,13 @@
 
 | Methode | Pfad                | Beschreibung                            |
 |---------|---------------------|-----------------------------------------|
-| GET     | /api/recommendation/tag        | Verfügbare Tags abrufen            |
+| GET     | /api/recommendation/tags        | Verfügbare Tags abrufen            |
 
 ---
 
 ## Details
 
-### 1. GET /api/recommendation/tag
+### 1. GET /api/recommendation/tags
 
 **Beschreibung:**  
 Liefert alle verfügbaren Tags in Tag-Gruppen einer bestimmten Kategorie zurück. Filterbar nach Kategorie.
@@ -16,7 +16,7 @@ Liefert alle verfügbaren Tags in Tag-Gruppen einer bestimmten Kategorie zurück
 **Query-Parameter:**
 | Parameter | Typ   | Beschreibung       |
 |-----------|-------|--------------------|
-| status    | Enum  | `RECIPE`, `MEDIA`, `LOCATION`, `PRODUCT` |
+| category    | Enum  | `RECIPE`, `MEDIA`, `LOCATION`, `PRODUCT` |
 
 **Antwort:**  
 `200 OK`
