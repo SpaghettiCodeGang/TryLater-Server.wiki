@@ -1,3 +1,1 @@
-| Task | Assignee | Workdays |
-|---|---|---|
-|Ausformulierung Pflichtenheft| Elias ||
+Ausformulierung des Pflichtenheftes erfolgte durch Elias.
