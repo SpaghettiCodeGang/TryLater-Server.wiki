@@ -23,5 +23,6 @@
 ### 4. Arbeitspensum
 - [Backend](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Arbeitspensum-Backend)
 - [Frontend](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Arbeitspensum-Frontend)
+- [Design](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Arbeitspensum-Design)
 - [Dokumentation](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Arbeitspensum-Dokumentation)
 
