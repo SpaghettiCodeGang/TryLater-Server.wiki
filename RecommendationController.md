@@ -2,16 +2,16 @@
 
 | Methode | Pfad                | Beschreibung                            |
 |---------|---------------------|-----------------------------------------|
-| GET     | /api/recommendation/assignment        | Empfehlungen des Nutzers abrufen             |
+| GET     | /api/recommendation       | Empfehlungen des Nutzers abrufen             |
 | POST    | /api/recommendation                   | Neue Empfehlung  erstellen                   |
-| PATCH     | /api/recommendation/assignment{id}    | Empfehlung annehmen                          |
-| DELETE  | /api/recommendation/assignment{id}    | Empfehlung ablehnen                          |
+| PATCH     | /api/recommendation{id}    | Empfehlung annehmen                          |
+| DELETE  | /api/recommendation{id}    | Empfehlung ablehnen                          |
 
 ---
 
 ## Details
 
-### 1. GET /api/recommendation/assignment
+### 1. GET /api/recommendation
 
 **Beschreibung:**  
 Liefert alle Empfehlungen des angemeldeten Nutzers zurück. Optional filterbar nach Status.
@@ -157,7 +157,7 @@ Erstellt eine neue Empfehlung und sendet sie an andere Nutzer.
 }
 ```
 
-### 4. DELETE /api/recommendation/assignment/{id}
+### 4. DELETE /api/recommendation/{id}
 
 **Beschreibung:**  
 Lehnt eine Empfehlung endgültig ab. Die Empfehlungszuordnung wird endgültig gelöscht.
