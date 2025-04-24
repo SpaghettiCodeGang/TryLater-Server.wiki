@@ -4,8 +4,8 @@
 |---------|---------------------|-----------------------------------------|
 | GET     | /api/recommendation       | Empfehlungen des Nutzers abrufen             |
 | POST    | /api/recommendation                   | Neue Empfehlung  erstellen                   |
-| PATCH     | /api/recommendation{id}    | Empfehlung annehmen                          |
-| DELETE  | /api/recommendation{id}    | Empfehlung ablehnen                          |
+| PATCH     | /api/recommendation/{id}    | Empfehlung annehmen                          |
+| DELETE  | /api/recommendation/{id}    | Empfehlung ablehnen                          |
 
 ---
 
