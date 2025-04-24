@@ -19,6 +19,7 @@
 
 - [Tools und Technik](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Tools-Technik)
 - [Git-Konventionen](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Git-Konventionen)
+- [JavaDoc](https://spaghetticodegang.github.io/TryLater-Server/)
 
 ### 4. Arbeitspensum
 - [Backend](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Arbeitspensum-Backend)
