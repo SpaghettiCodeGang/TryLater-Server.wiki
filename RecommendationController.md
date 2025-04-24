@@ -98,7 +98,7 @@ Erstellt eine neue Empfehlung und sendet sie an andere Nutzer.
 
 `400 Bad Request` – ungültige Eingabe
 
-### 3. PATCH /api/recommendation/assignment/{id}
+### 3. PATCH /api/recommendation/{id}
 
 **Beschreibung:**  
 Ändert den Zuordnungsstatus einer Empfehlung von SENT auf ACCEPTED 
