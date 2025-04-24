@@ -3,7 +3,7 @@
 | Methode | Pfad                | Beschreibung                            |
 |---------|---------------------|-----------------------------------------|
 | POST    | /api/image          | Bild hochladen                          |
-| DELETE  | /api/image          | Bild löschen                            |
+| DELETE  | /api/image/{imgPath}          | Bild löschen                            |
 
 ---
 
@@ -35,7 +35,7 @@ Lädt die bereitgestellte Bilddatei hoch. Es werden nur jpeg, png und webp akzep
 `400 Bad Request` – ungültige Eingabe
 
 
-### 3. DELETE /api/images
+### 3. DELETE /api/image/{imgPath}
 
 **Beschreibung:**  
 Löscht die mittels Id angegebene Bilddatei.
