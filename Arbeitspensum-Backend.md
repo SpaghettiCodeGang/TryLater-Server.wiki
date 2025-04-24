@@ -19,4 +19,4 @@
 |Benutzerdaten aendern | Janek |1d|
 |Erweiterung der Bilderlöschung | Janek | 1d|
 |Anpassung der Empfehlungs-API | Janek |1d |
-|Benutzer löschen | Elias | |
+|Benutzer löschen | Janek | |
