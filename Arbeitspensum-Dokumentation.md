@@ -1,3 +1,3 @@
-Ausformulierung des Pflichtenheftes erfolgte durch Elias.
+Überwachung der Dokumentation Ausformulierung des Pflichtenheftes erfolgte durch Elias.
 
 Klassendiagramme und Use-Case-Diagramme wurden von Sören und Janek erstellt.
