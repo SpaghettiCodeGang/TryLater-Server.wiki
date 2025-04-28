@@ -6,16 +6,15 @@
 |Contact Page | Sören |1d |
 |Navigation Bar | Paul |2d |
 |Image Processor für Upload | Sören |1d |
-|Settings Page | Sören | |
+|Settings Page | Sören |1d |
 |Benutzer löschen | | |
-|Datenschutz und Impressum Overlay | | |
 |Kontakte auswählen Overlay | Paul | |
 |Passwort ändern Overlay | | |
-|Blockierte Kontakte Overlay | | |
+|Blockierte Kontakte Overlay |Sören |2d |
 |Tags auswählen Overlay | Paul | |
 |New Recommendations (Main Page) | Paul | |
-|Discover-Recommendations (Main Page) | Sören | |
-|Profil bearbeiten Overlay | Sören ||
+|Discover-Recommendations (Main Page) | Sören | 2d |
+|Profil bearbeiten Overlay | Sören |1d|
 |My-Recommendations | | |
 |Recommendation-Card create (Komponente) |Paul||
-|Recommendation-Card normal (Komponente) |||
+|Recommendation-Card normal (Komponente) |Sören|1d|
