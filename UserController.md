@@ -134,6 +134,14 @@ Erstellt ein neues Benutzerkonto.
 **Beschreibung:**  
 Löscht das eigene bestehende Benutzerkonto.
 
+**Request Body:**
+
+```json
+{
+  "password": "abc123"
+}
+```
+
 **Antwort:**  
 `204 NO CONTENT`
 
