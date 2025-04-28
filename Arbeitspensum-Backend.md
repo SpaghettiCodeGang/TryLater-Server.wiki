@@ -1,3 +1,5 @@
+Quick-Fixes für Backend: Janek
+
 | Task | Assignee | Workdays |
 |---|---|---|
 |Benutzer koennen sich registrieren | Sören | 1d |
@@ -18,5 +20,5 @@
 |Empfehlung ansehen | Janek | 1d|
 |Benutzerdaten aendern | Janek |1d|
 |Erweiterung der Bilderlöschung | Janek | 1d|
-|Anpassung der Empfehlungs-API | Janek |1d |
-|Benutzer löschen | Janek | |
+|Anpassung der Empfehlungs-API | Janek | 1d |
+|Benutzer löschen | Janek | 3d|
