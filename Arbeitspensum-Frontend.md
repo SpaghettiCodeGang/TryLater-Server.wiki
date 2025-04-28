@@ -15,6 +15,6 @@
 |New Recommendations (Main Page) | Paul | |
 |Discover-Recommendations (Main Page) | Sören | 2d |
 |Profil bearbeiten Overlay | Sören |1d|
-|My-Recommendations | | |
+|My-Recommendations |Elias | |
 |Recommendation-Card create (Komponente) |Paul||
 |Recommendation-Card normal (Komponente) |Sören|1d|
