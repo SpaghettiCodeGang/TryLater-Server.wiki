@@ -14,6 +14,8 @@ Klassendiagramme und Use-Case-Diagramme wurden von Sören und Janek erstellt.
 
 Grundstrukturen des Back- und Frontends wurden durch Sören erstellt.
 
-Hauptverantwortung nach Einrichtung des Frontends oblag Paul, die des Backends oblag Janek.
+Hauptverantwortung des Frontends oblag Paul, daran gearbeitet haben Paul, Sören und Elias.
+
+Hauptverantwortung des Backends oblag Janek, daran gearbeitet haben Sören, Paul und Janek.
 
 
