@@ -14,7 +14,6 @@ Bug-Fixes: Sören
 |Settings Page | Sören | 1d |
 |Benutzer löschen | Sören | 1d |
 |Kontakte auswählen Overlay | Paul | 2d |
-|Passwort ändern Overlay | | |
 |Blockierte Kontakte Overlay | Sören | 2d |
 |Tags auswählen Overlay | Paul | 3d |
 |New Recommendations (Main Page) | Paul | 2d |
