@@ -10,12 +10,14 @@ Inhalt des Pflichtenheftes wurde durch alle Mitgliedern festgelegt.
 
 Überwachung der Dokumentation und Ausformulierung des Pflichtenheftes erfolgte durch Elias.
 
+Pflege des Javadocs für das Backend oblag Janek.
+
 Klassendiagramme und Use-Case-Diagramme wurden von Sören und Janek erstellt.
 
 Grundstrukturen des Back- und Frontends wurden durch Sören erstellt.
 
-Hauptverantwortung des Frontends oblag Paul, daran gearbeitet haben Paul, Sören und Elias.
+Hauptverantwortung des Frontends oblag Paul. Daran gearbeitet haben Paul, Sören und Elias mit kumulierten 29 Arbeitstagen.
 
-Hauptverantwortung des Backends oblag Janek, daran gearbeitet haben Sören, Paul und Janek.
+Hauptverantwortung des Backends oblag Janek. Daran gearbeitet haben Sören, Paul und Janek mit kumulierten 25 Arbeitstagen.
 
 
