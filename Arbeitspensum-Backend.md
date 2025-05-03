@@ -6,6 +6,7 @@ Pflegen der Javadoc: Janek
 
 | Task | Assignee | Workdays |
 |---|---|---|
+|Backend aufsetzen | Sören | 2d |
 |Benutzer koennen sich registrieren | Sören | 1d |
 |Benutzer koennen sich anmelden | Sören | 1d |
 |Benutzer koennen sich abmelden | Sören | 1d |
