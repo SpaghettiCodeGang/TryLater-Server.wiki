@@ -8,7 +8,7 @@
 - [Klassendiagramm](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Klassendiagramm)
 - [Use-Case-Diagramm](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Use%E2%80%90Case%E2%80%90Diagramm)
 
-### 2. Entwurf (25.03.2025 - 13.04.2025) und Implementierung (31.03.2025 - *)
+### 2. Entwurf (25.03.2025 - 13.04.2025) und Implementierung (31.03.2025 - 02.05.2025)
 (Wie sieht die Systemstruktur aus? Wie kommunizieren Komponenten? Welche Endpunkte gibt es?)
 
 - [Design Showcase](https://github.com/SpaghettiCodeGang/TryLater-Server/wiki/Design-(Figma))
