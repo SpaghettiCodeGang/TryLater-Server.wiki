@@ -19,6 +19,6 @@ Bug-Fixes: Sören
 |New Recommendations (Main Page) | Paul | 2d |
 |Discover-Recommendations (Main Page) | Sören | 2d |
 |Profil bearbeiten Overlay | Sören | 1d |
-|My-Recommendations | Elias | |
+|My-Recommendations | Elias | 2d |
 |Recommendation-Card create (Komponente) | Paul | 2d |
 |Recommendation-Card normal (Komponente) | Sören | 1d |
